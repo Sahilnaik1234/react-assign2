@@ -1,0 +1,27 @@
+.back-btn {
+  margin-bottom: 18px;
+  padding: 8px 16px;
+  background: linear-gradient(90deg, #43cea2 0%, #185a9d 100%);
+  color: #ec7373;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background 0.2s;
+}
+.back-btn:hover {
+  background: linear-gradient(90deg, #185a9d 0%, #43cea2 100%);
+}
+
+.post-card {
+  margin-bottom: 18px;
+  padding: 18px;
+  border: 1px solid #226cf5;
+  border-radius: 8px;
+  background: #a2d8d8;
+  box-shadow: 0 2px 8px rgba(67, 206, 162, 0.07);
+  transition: box-shadow 0.2s;
+}
+.post-card:hover {
+  box-shadow: 0 4px 16px rgba(14, 18, 22, 0.12);
+}

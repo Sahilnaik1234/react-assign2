@@ -1,0 +1,21 @@
+.users-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.sort-select {
+  padding: 8px;
+  border-radius: 5px;
+  border: 1px solid #f34545;
+  cursor: pointer;
+}
+.star-btn {
+  background: none;
+  border: none;
+  font-size: 1.2rem;
+  cursor: pointer;
+  color: #ffd700;
+  margin-left: 8px;
+}
